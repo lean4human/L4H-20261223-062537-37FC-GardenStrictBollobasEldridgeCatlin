@@ -9,5 +9,35 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-062537-37FC-GardenStrictBollobasEldridgeCatlin",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2ee16958fa71a8ee9188b0ea1f32fea2a980991880c3045e9e830287ae49ab9b",
+      "source": {
+        "revision": "08b10d6826aaa3639a4a7e520a0d8b9b2b707e51",
+        "path": "README.md",
+        "sha256": "48e68728d32ca28aaa1e8664f185fb75e948880f4963cd3d26582609c31ea961",
+        "authors": [
+          "B. Bollobás",
+          "S. E. Eldridge",
+          "P. A. Catlin"
+        ],
+        "locator": "Open Problem Garden 48232, Opening conjecture (BEC-conjecture)",
+        "prior_credit": "The post credits Béla Bollobás, S. E. Eldridge and P. A. Catlin. The survey by Kierstead, Kostochka and Yu states the version allowing equality. Kim and Liu establish results under additional hypotheses."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G_1$ and $G_2$ be graphs on $n$ vertices each. If $(\\Delta(G_1)+1)(\\Delta(G_2)+1)<n+1$, must there be a bijection from $V(G_1)$ to $V(G_2)$ sending every edge of $G_1$ to a nonedge of $G_2$?",
+          "title": "The strict Bollobás–Eldridge–Catlin packing question",
+          "value": "This asks for the exact strict threshold recorded in the Garden. The common formulation allowing equality at one more than the order is stronger."
+        },
+        "zh": {
+          "statement": "设 $G_1$ 和 $G_2$ 均为 $n$ 阶图。若 $(\\Delta(G_1)+1)(\\Delta(G_2)+1)<n+1$，是否必有从 $V(G_1)$ 到 $V(G_2)$ 的双射，把 $G_1$ 的每条边映成 $G_2$ 的非边？",
+          "title": "Bollobás、Eldridge 与 Catlin 图打包猜想的严格不等式版本",
+          "value": "此题保留原帖的严格不等式。文献中常见的版本还允许乘积等于顶点数加一，要求更强。"
+        }
+      }
+    }
+  }
 }

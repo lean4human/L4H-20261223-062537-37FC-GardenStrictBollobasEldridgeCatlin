@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The quantities are natural numbers, so the strict bound is equivalent to the product being at most the order. The Garden condition is weaker than the usual literature conjecture permitting equality at order plus one. An empty graph on zero vertices would not satisfy the strict premise.",
+      "clause": "order",
+      "conclusion": "The target asserts precisely that a packing permutation exists for every graph pair satisfying the strict degree condition.",
+      "definitions": "Both graphs have the same finite vertex type, so the graph orders agree exactly. Maximum degree is the maximum of the vertex degrees, and packing means a permutation of the common vertex set sends each edge of the first graph to a nonedge of the second.",
+      "dependencies": "The survey Conjecture 2.7 and Kim and Liu Conjecture 1.1 use the stronger nonstrict version. Theorems 1.2 and 1.3 in the latter paper establish restricted asymptotic ranges, leaving the general Garden statement distinct.",
+      "hypotheses": "The product of the two maximum degrees incremented by one is strictly less than the number of vertices incremented by one.",
+      "nonvacuity": "For two edgeless graphs on a positive number of vertices the product is one, satisfying the premise, and the identity permutation is a packing.",
+      "quantifiers": "All finite nonempty vertex types and both simple graphs on that same vertex type are quantified over. Graphs on different equal-sized vertex sets are transported by a bijection.",
+      "scope_and_credit": "The original Garden credits Bollobas, Eldridge and Catlin and the bibliography identifies their early work. The selected exact threshold is retained and the prior stronger formulation is cited separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The quantities are natural numbers, so the strict bound is equivalent to the product being at most the order. The Garden condition is weaker than the usual literature conjecture permitting equality at order plus one. An empty graph on zero vertices would not satisfy the strict premise.",
+      "clause": "product",
+      "conclusion": "The target asserts precisely that a packing permutation exists for every graph pair satisfying the strict degree condition.",
+      "definitions": "Both maximum degrees are incremented by one before multiplying, precisely as in the Garden conjecture. Maximum degree is the maximum of the vertex degrees, and packing means a permutation of the common vertex set sends each edge of the first graph to a nonedge of the second.",
+      "dependencies": "The survey Conjecture 2.7 and Kim and Liu Conjecture 1.1 use the stronger nonstrict version. Theorems 1.2 and 1.3 in the latter paper establish restricted asymptotic ranges, leaving the general Garden statement distinct.",
+      "hypotheses": "The product of the two maximum degrees incremented by one is strictly less than the number of vertices incremented by one.",
+      "nonvacuity": "For two edgeless graphs on a positive number of vertices the product is one, satisfying the premise, and the identity permutation is a packing.",
+      "quantifiers": "All finite nonempty vertex types and both simple graphs on that same vertex type are quantified over. Graphs on different equal-sized vertex sets are transported by a bijection.",
+      "scope_and_credit": "The original Garden credits Bollobas, Eldridge and Catlin and the bibliography identifies their early work. The selected exact threshold is retained and the prior stronger formulation is cited separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The quantities are natural numbers, so the strict bound is equivalent to the product being at most the order. The Garden condition is weaker than the usual literature conjecture permitting equality at order plus one. An empty graph on zero vertices would not satisfy the strict premise.",
+      "clause": "bound",
+      "conclusion": "The target asserts precisely that a packing permutation exists for every graph pair satisfying the strict degree condition.",
+      "definitions": "The displayed inequality is strict and its integer form agrees with the stated Garden threshold. Maximum degree is the maximum of the vertex degrees, and packing means a permutation of the common vertex set sends each edge of the first graph to a nonedge of the second.",
+      "dependencies": "The survey Conjecture 2.7 and Kim and Liu Conjecture 1.1 use the stronger nonstrict version. Theorems 1.2 and 1.3 in the latter paper establish restricted asymptotic ranges, leaving the general Garden statement distinct.",
+      "hypotheses": "The product of the two maximum degrees incremented by one is strictly less than the number of vertices incremented by one.",
+      "nonvacuity": "For two edgeless graphs on a positive number of vertices the product is one, satisfying the premise, and the identity permutation is a packing.",
+      "quantifiers": "All finite nonempty vertex types and both simple graphs on that same vertex type are quantified over. Graphs on different equal-sized vertex sets are transported by a bijection.",
+      "scope_and_credit": "The original Garden credits Bollobas, Eldridge and Catlin and the bibliography identifies their early work. The selected exact threshold is retained and the prior stronger formulation is cited separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The quantities are natural numbers, so the strict bound is equivalent to the product being at most the order. The Garden condition is weaker than the usual literature conjecture permitting equality at order plus one. An empty graph on zero vertices would not satisfy the strict premise.",
+      "clause": "bijection",
+      "conclusion": "The target asserts precisely that a packing permutation exists for every graph pair satisfying the strict degree condition.",
+      "definitions": "The existential map is a finite vertex equivalence, giving two-sided bijectivity rather than a possible injection. Maximum degree is the maximum of the vertex degrees, and packing means a permutation of the common vertex set sends each edge of the first graph to a nonedge of the second.",
+      "dependencies": "The survey Conjecture 2.7 and Kim and Liu Conjecture 1.1 use the stronger nonstrict version. Theorems 1.2 and 1.3 in the latter paper establish restricted asymptotic ranges, leaving the general Garden statement distinct.",
+      "hypotheses": "The product of the two maximum degrees incremented by one is strictly less than the number of vertices incremented by one.",
+      "nonvacuity": "For two edgeless graphs on a positive number of vertices the product is one, satisfying the premise, and the identity permutation is a packing.",
+      "quantifiers": "All finite nonempty vertex types and both simple graphs on that same vertex type are quantified over. Graphs on different equal-sized vertex sets are transported by a bijection.",
+      "scope_and_credit": "The original Garden credits Bollobas, Eldridge and Catlin and the bibliography identifies their early work. The selected exact threshold is retained and the prior stronger formulation is cited separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The quantities are natural numbers, so the strict bound is equivalent to the product being at most the order. The Garden condition is weaker than the usual literature conjecture permitting equality at order plus one. An empty graph on zero vertices would not satisfy the strict premise.",
+      "clause": "disjoint",
+      "conclusion": "The target asserts precisely that a packing permutation exists for every graph pair satisfying the strict degree condition.",
+      "definitions": "Every edge of the first graph is sent to a nonedge of the second, ensuring disjoint edge sets. Maximum degree is the maximum of the vertex degrees, and packing means a permutation of the common vertex set sends each edge of the first graph to a nonedge of the second.",
+      "dependencies": "The survey Conjecture 2.7 and Kim and Liu Conjecture 1.1 use the stronger nonstrict version. Theorems 1.2 and 1.3 in the latter paper establish restricted asymptotic ranges, leaving the general Garden statement distinct.",
+      "hypotheses": "The product of the two maximum degrees incremented by one is strictly less than the number of vertices incremented by one.",
+      "nonvacuity": "For two edgeless graphs on a positive number of vertices the product is one, satisfying the premise, and the identity permutation is a packing.",
+      "quantifiers": "All finite nonempty vertex types and both simple graphs on that same vertex type are quantified over. Graphs on different equal-sized vertex sets are transported by a bijection.",
+      "scope_and_credit": "The original Garden credits Bollobas, Eldridge and Catlin and the bibliography identifies their early work. The selected exact threshold is retained and the prior stronger formulation is cited separately.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "eacbad65fc0254720cf3806a990ed6bff218c74225ebe67b7c4df2d0ca923a3d",
+  "repository": "lean4human/L4H-20261223-062537-37FC-GardenStrictBollobasEldridgeCatlin",
+  "reviewer_operation": "site-review-efV75ZPR-BOQ3WtUa4BoYGuKxkLZzQ_iD1TuP94EFB8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "All finite nonempty vertex types and both simple graphs on that same vertex type are quantified over. Graphs on different equal-sized vertex sets are transported by a bijection. Maximum degree is the maximum of the vertex degrees, and packing means a permutation of the common vertex set sends each edge of the first graph to a nonedge of the second. The product of the two maximum degrees incremented by one is strictly less than the number of vertices incremented by one. The target asserts precisely that a packing permutation exists for every graph pair satisfying the strict degree condition. The original Garden credits Bollobas, Eldridge and Catlin and the bibliography identifies their early work. The selected exact threshold is retained and the prior stronger formulation is cited separately.",
+  "source_digest": "48e68728d32ca28aaa1e8664f185fb75e948880f4963cd3d26582609c31ea961",
+  "target_id": "proposition"
+}

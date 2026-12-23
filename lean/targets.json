@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "2ee16958fa71a8ee9188b0ea1f32fea2a980991880c3045e9e830287ae49ab9b",
-      "source": {
-        "revision": "08b10d6826aaa3639a4a7e520a0d8b9b2b707e51",
-        "path": "README.md",
-        "sha256": "48e68728d32ca28aaa1e8664f185fb75e948880f4963cd3d26582609c31ea961",
-        "authors": [
-          "B. Bollobás",
-          "S. E. Eldridge",
-          "P. A. Catlin"
-        ],
-        "locator": "Open Problem Garden 48232, Opening conjecture (BEC-conjecture)",
-        "prior_credit": "The post credits Béla Bollobás, S. E. Eldridge and P. A. Catlin. The survey by Kierstead, Kostochka and Yu states the version allowing equality. Kim and Liu establish results under additional hypotheses."
-      },
       "reading": {
         "en": {
           "statement": "Let $G_1$ and $G_2$ be graphs on $n$ vertices each. If $(\\Delta(G_1)+1)(\\Delta(G_2)+1)<n+1$, must there be a bijection from $V(G_1)$ to $V(G_2)$ sending every edge of $G_1$ to a nonedge of $G_2$?",
@@ -37,7 +23,45 @@
           "title": "Bollobás、Eldridge 与 Catlin 图打包猜想的严格不等式版本",
           "value": "此题保留原帖的严格不等式。文献中常见的版本还允许乘积等于顶点数加一，要求更强。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The product may equal the order. Equality at one more than the order lies outside the source question.",
+        "correspondence": {
+          "conclusion": "One permutation must send every edge to a nonedge of the second graph.",
+          "correspondence": "Identify each vertex set with the same finite type using a labeling. A bijection between the original sets then becomes a permutation. Decidable adjacency is available on finite graphs. The order is the cardinality of the shared type.",
+          "definitions": "Both graphs are finite, simple and undirected with the same positive order $n$. The maximum degree $\\Delta$ of an edgeless graph is zero.",
+          "hypotheses": "The product of the two maximum degrees increased individually by one is strictly less than one more than the order.",
+          "reviewer": "site-review-efV75ZPR-BOQ3WtUa4BoYGuKxkLZzQ_iD1TuP94EFB8",
+          "scope": "The product may equal the order. Equality at one more than the order lies outside the source question.",
+          "source_statement": "Let $G_1$ and $G_2$ be graphs on $n$ vertices each. If $(\\Delta(G_1)+1)(\\Delta(G_2)+1)<n+1$, must there be a bijection from $V(G_1)$ to $V(G_2)$ sending every edge of $G_1$ to a nonedge of $G_2$?"
+        },
+        "dependencies": "Finite simple graphs, finite sets, adjacency and vertex permutations. The Ore degree uses the line graph. Clique size in an exception is checked by cardinality.",
+        "domains": "Pairs of finite simple undirected graphs of the same positive order.",
+        "evidence": {
+          "audit_sha256": "6e232be0342a286d592cfb75cbf6bb6a2800e9c1ecacafaf54d131249d2f0b3b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "eacbad65fc0254720cf3806a990ed6bff218c74225ebe67b7c4df2d0ca923a3d"
+        },
+        "nonvacuity": "Two perfect matchings on four vertices meet the strict hypothesis.",
+        "preparer": "site-publication-08b10d6826aaa3639a4a7e520a0d8b9b2b707e51",
+        "reviewer": "site-review-efV75ZPR-BOQ3WtUa4BoYGuKxkLZzQ_iD1TuP94EFB8",
+        "source_sha256": "48e68728d32ca28aaa1e8664f185fb75e948880f4963cd3d26582609c31ea961",
+        "target_digest": "2ee16958fa71a8ee9188b0ea1f32fea2a980991880c3045e9e830287ae49ab9b"
+      },
+      "source": {
+        "authors": [
+          "B. Bollobás",
+          "S. E. Eldridge",
+          "P. A. Catlin"
+        ],
+        "locator": "Open Problem Garden 48232, Opening conjecture (BEC-conjecture)",
+        "path": "README.md",
+        "prior_credit": "The post credits Béla Bollobás, S. E. Eldridge and P. A. Catlin. The survey by Kierstead, Kostochka and Yu states the version allowing equality. Kim and Liu establish results under additional hypotheses.",
+        "revision": "08b10d6826aaa3639a4a7e520a0d8b9b2b707e51",
+        "sha256": "48e68728d32ca28aaa1e8664f185fb75e948880f4963cd3d26582609c31ea961"
+      },
+      "state": "ready",
+      "target_digest": "2ee16958fa71a8ee9188b0ea1f32fea2a980991880c3045e9e830287ae49ab9b"
     }
   }
 }
